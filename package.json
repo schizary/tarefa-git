@@ -1,0 +1,12 @@
+{
+  "name": "pousada-app",
+  "version": "1.0.0",
+  "description": "Demo app for pousada coding exercise",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
